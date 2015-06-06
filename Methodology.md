@@ -1,0 +1,1 @@
+The techniques we used in therapy differ from previously published methods of therapy and we treated many cases that had been previously resistant to therapy. The knowledge attained from the bilateral critical reflective discussions between us was extensive, we found it to be efficient
