@@ -1,0 +1,1 @@
+The aim of Our study was to investigate the theoretical and practical knowledge obtained from our joint psychotherapeutic practice and research over ten years. The Practical goal was to utilise this knowledge for the development of a new model of professional practice and research methodology, together with training programmes for further dissemination of the knowledge attained.
